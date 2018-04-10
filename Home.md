@@ -1,3 +1,3 @@
 Welcome to the jframeworkV2 wiki!
 
-First demo page!
+Still in development, so Wiki is pretty much useless for now. :-(

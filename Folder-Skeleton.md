@@ -1,8 +1,7 @@
-
 Skeleton
 ---
-  | Folder    | file / folder      | description                                                                              |
-  | :---:     |     :---           | :---                                                                                 |
+  | Folder    | file / folder      | Description                                                                          |
+  | :---:     |     :---           | :--                                                                                  |
   | config    | app.ini            | Configure the App by changing the parameters.                                        |
   | config    | core.ini           | Internal use only!                                                                   |
   | config    | database.ini       | Define your database configuration like hostname, database, user and password.       | 

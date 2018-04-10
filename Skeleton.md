@@ -1,5 +1,3 @@
-Skeleton
----
   | Folder    | file / folder      | Description                                                                          |
   | :---:     |     :---           | :--                                                                                  |
   | config    | app.ini            | Configure the App by changing the parameters.                                        |
